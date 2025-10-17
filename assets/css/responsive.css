@@ -1,0 +1,218 @@
+/* ✅ Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+    main {
+        width: 100%;
+        margin-left: 0;
+        padding: 30px;
+    }
+
+    .site-header {
+        left: 0;
+        padding: 0 20px;
+    }
+
+    .sidebar {
+        position: fixed;
+        left: -400px;
+        transition: 0.4s ease;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .services-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+   @media (max-width: 992px) {
+    .blog-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+ }
+
+   @media (max-width: 600px) {
+    .blog-wrapper {
+        grid-template-columns: 1fr;
+    }
+ }
+
+
+
+
+
+    .contact-wrapper {
+        flex-direction: column;
+    }
+}
+
+/* ✅ Mobile (max-width: 576px) */
+@media (max-width: 576px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+    .site-footer {
+        padding: 20px;
+    }
+
+    
+}
+
+/* ✅ Burger button only on mobile */
+.sidebar-toggle {
+    display: none;
+    position: absolute;
+    top: 10px;
+    right: -50px;
+    background: #ffb400;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ✅ Mobile Mode */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%);
+        z-index: 999;
+    }
+
+    .sidebar.active {
+        transform: translateX(0);
+    }
+
+    .sidebar-toggle {
+        display: block;
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        background: #ffb400;
+        color: white;
+        border: none;
+        padding: 10px 14px;
+        font-size: 22px;
+        border-radius: 5px;
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    main {
+        margin-left: 0 !important;
+    }
+}
+
+/* ✅ Desktop Default */
+@media (min-width: 769px) {
+    main {
+        margin-left: 400px;
+        padding: 50px;
+    }
+}
+
+/* ✅ Testimonials Default */
+.testimonials-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+@media (max-width: 992px) {
+    .testimonials-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .testimonials-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ✅ Footer Responsive */
+.site-footer {
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* ✅ Tablet და ქვევით */
+@media (max-width: 992px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-left p,
+    .footer-left a {
+        font-size: 18px;
+    }
+
+    .footer-social a i {
+        font-size: 32px;
+    }
+}
+
+/* ✅ Mobile პატარა ეკრანებისთვის */
+@media (max-width: 576px) {
+    .footer-left p,
+    .footer-left a {
+        font-size: 16px;
+    }
+
+    .footer-social {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .footer-social a i {
+        font-size: 28px;
+    }
+}

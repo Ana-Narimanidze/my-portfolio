@@ -1,0 +1,1273 @@
+/* ========== Global Styles ========== */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background: #f8f8f8;
+    line-height: 1.6;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+ul {
+    list-style: none;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* ========== Layout Wrapper ========== */
+
+
+main {
+    margin-left: 400px;
+    padding: 50px;
+    background: #fff;
+    width: auto; 
+    min-height: 100vh;
+}
+
+
+/* ========== Header ========== */
+
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 400px;   
+    right: 0;      
+    background: #d2cfcf;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    border-bottom: 1px solid #eee;
+    z-index: 1000;
+}
+
+
+.site-header .logo a {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+
+.main-nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+
+.main-nav a {
+    font-size: 24px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block; 
+}
+
+.main-nav a:hover {
+    color: #ffb400;
+    transform: scale(1.1); 
+}
+
+
+
+
+
+/* ✅ Sidebar  */
+
+
+.sidebar {
+    width: 400px;
+    position: fixed;
+    height: 100vh;
+    left: 0;
+    top: 0;
+    background: #ffffff;
+    padding: 20px 60px;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    transition: transform 0.3s ease;
+}
+
+
+/* Profile Section */
+
+
+.sidebar .profile {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.sidebar .profile img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+
+.sidebar .profile h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+
+.sidebar .profile p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* Social Links */
+
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin: 15px 0 20px;
+}
+
+
+.social-links a {
+    background: #ffb400;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+
+.social-links a img {
+    width: 16px;
+    height: 16px;
+}
+
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+
+/* Personal Info */
+
+
+.personal-info {
+    margin: 20px 0;
+}
+
+
+.personal-info .info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+.personal-info .label {
+    background: #ffb400;
+    color: #000;
+    padding: 3px 8px;
+    font-weight: 600;
+    border-radius: 3px;
+}
+
+
+.personal-info .value {
+    color: #444;
+    font-weight: 500;
+}
+
+
+.personal-info .value.available {
+    color: green;
+    font-weight: 600;
+}
+
+
+/* Sidebar Section Title */
+
+
+.sidebar-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 25px 0 10px;
+    color: #000;
+}
+
+
+/* ✅ Languages Section Fix */
+
+
+.progress-item {
+    margin-bottom: 20px;        
+}
+
+
+.progress-item .label {
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;         
+}
+
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.progress-bar {
+    height: 4px;               
+    background: #ffe4a3;       
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+
+.progress-bar span {
+    display: block;
+    height: 100%;
+    background: #ffb400;       
+}
+
+
+
+/* Extra Skills */
+.extra-skills {
+    margin: 15px 0;
+}
+
+
+.extra-skills li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.extra-skills li::before {
+    content: "▢";
+    color: #ffb400;
+    font-size: 14px;
+}
+
+
+/* CV Download */
+
+
+.resume-download {
+    margin-top: 25px;
+    text-align: center;
+}
+
+
+.resume-download .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #ffb400;
+    color: #000;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+
+.resume-download .btn:hover {
+    background: #e0a000;
+}
+
+
+/* Sidebar Sections Spacing */
+.sidebar section,
+.sidebar .personal-info,
+.sidebar .languages,
+.sidebar .skills,
+.sidebar .extra-skills,
+.sidebar .resume-download {
+    margin-bottom: 28px;
+}
+
+
+
+/* ========== Sections ========== */
+/* ✅ My Services  */
+
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;  
+}
+
+
+.section-title h2 {
+    font-size: 36px;      
+    font-weight: 700;     
+    color: #000;
+    margin-bottom: 15px;  
+}
+
+
+.section-title p {
+    font-size: 20px;
+    color: #666;          
+    line-height: 1.6;
+}
+
+
+/* ========== Hero Section ========== */
+
+
+.hero-section {
+    width: 100%;
+    padding: 80px 0;
+    background: #f7f7f7;
+    margin-bottom: 80px;
+}
+
+
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    width: 90%;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+
+.hero-left {
+    flex: 1;
+}
+
+
+.hero-left h1 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #000;
+}
+
+
+.hero-left .highlight {
+    color: #ffb400;
+}
+
+
+.hero-desc {
+    margin: 20px 0;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    max-width: 480px;
+}
+
+
+.primary-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #ffb400;
+    color: #000;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+.primary-btn:hover {
+    background: #e0a000;
+}
+
+
+/* ========== Services Section ========== */
+
+
+.services-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+.service-card {
+    background: #fff;
+    padding: 35px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 320px;  
+}
+
+
+.service-card .icon {
+    width: 70px;
+    height: 70px;
+    background: #ffb400;   
+    border-radius: 50%;    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+
+.service-card .icon img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+
+.service-card img {
+    width: 55px;
+    height: 55px;  
+    margin-bottom: 15px;
+}
+
+
+.service-card {
+    border: 2px solid transparent; 
+}
+
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-color: #ffb400; 
+ }
+
+
+.service-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+
+.service-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;   
+    margin-top: -5px;   
+}
+
+
+/* ========== Pricing Section (Updated like Services) ========== */
+
+
+section#pricing {
+    margin-top: 80px;
+}
+
+
+.pricing-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 100px auto 0;  
+}
+
+
+.pricing-card {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 240px;
+    border: 2px solid transparent; 
+}
+
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-color: #ffb400; 
+}
+
+
+.price {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 15px 0;
+    color: #000;
+}
+
+
+.pricing-card ul {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    padding: 0;
+}
+
+.pricing-card ul li {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+
+.pricing-card .btn {
+    background: #ffb400;
+    color: #000;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+
+.pricing-card .btn:hover {
+    background: #ffb400;
+   
+}
+
+
+/* ========== Testimonials Section ========== */
+
+
+.testimonials-wrapper {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+.testimonials-section {
+    margin-top: 120px;
+}
+
+
+.testimonial-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+
+.testimonial-card {
+    border: 2px solid transparent; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+
+.testimonial-card:hover {
+    border-color: #ffb400; 
+}
+
+
+.client-image img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 15px;
+}
+
+
+.client-info h3 {
+    font-size: 18px;
+    color: #222;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+
+.client-info .position {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+
+.client-info .feedback {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+
+/* ⭐ ვარსკვლავები */
+.rating {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #ffb400;
+}
+
+
+/* ========== Education Section ========== */
+
+.education-section {
+    margin-top: 120px;
+}
+
+
+.education-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.education-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+}
+
+
+.education-card:last-child {
+    border-bottom: none;
+}
+
+
+/* მარცხენა სვეტი */
+.education-left h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+
+.education-left p {
+    font-size: 18px;
+    color: #ffb400;
+    font-weight: 500;
+}
+
+
+/* მარჯვენა სვეტი */
+.education-right h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 8px;
+}
+
+
+.education-right p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+.education-section .education-left h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000000;
+}
+
+
+.education-section .education-left p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #ffb400;
+}
+
+
+.education-section .education-right h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000000ed;
+}
+
+
+.education-right h3 {
+    margin-bottom: 10px;  
+}
+
+
+.education-right p {
+    line-height: 1.7; 
+}    
+
+
+.education-left h4 {
+    margin-bottom: 8px;   
+}
+
+
+.education-left p {
+    line-height: 1.6;     
+}
+
+
+
+
+/* ========== Work Section ========== */
+
+
+.work-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+.work-section {
+    background: #f3f3f3;
+    padding: 60px 0;
+}
+
+
+.work-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px;
+    padding: 30px 0;
+    border-bottom: 1px solid #eee;
+}
+
+
+.work-card:last-child {
+    border-bottom: none;
+}
+
+
+/* მარცხენა სვეტი */
+
+.work-left h4 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+
+.work-left p {
+    font-size: 18px;
+    color: #ffb400;  /* ნარინჯისფერი თარიღისთვის */
+    font-weight: 400;
+}
+
+
+/* მარჯვენა სვეტი */
+
+.work-right h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 8px;
+}
+
+
+.work-right p {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ========== Education Section ========== */
+
+.education-section {
+    margin-bottom: 120px;  
+}
+
+
+.education-section {
+    background: #f3f3f3;
+    padding: 60px 0;
+}
+
+
+/* ✅ Portfolio Section */
+
+.portfolio-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    margin-top: 80px;
+}
+
+
+.portfolio-filter {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+.portfolio-filter button {
+    background: none;
+    border: none;
+    font-size: 22px;
+    margin: 0 15px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: 0.3s ease;
+    color: #333;
+}
+
+
+.portfolio-filter button.active {
+    color: #ffb400;
+    border-bottom: none;
+}
+
+
+.portfolio-filter button:hover {
+    color: #ffb400;
+    transform: translateY(-2px);  
+}
+
+
+/* Portfolio Grid */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    justify-items: center; 
+}
+
+
+.portfolio-item {
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 9px 25px rgba(0, 0, 0, 0.15); /* ✅ ჩრდილი */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+
+.portfolio-item:hover img {
+    transform: scale(1.05);
+}
+
+
+/* contact section */
+
+
+.contact-section {
+    background: #f3f3f3;
+    padding: 100px 0;
+}
+
+
+.contact-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; /* ✔ აღარ გაწელავს */
+} 
+
+
+.contact-container > div {
+    flex: 1;                    
+}
+
+/* სათაურების ცენტრირება */
+
+.contact-container h3 {
+    text-align: center;
+}
+
+
+.contact-form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #f2f2f7;
+    font-size: 15px;
+    border-radius: 6px;
+    outline: none;
+}
+
+
+.contact-form textarea {
+    min-height: 200px;
+    resize: none;
+    width: 100%;
+    background: #f2f2f7;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+
+.send-btn {
+    background: #ffb400;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    color: #000;
+    font-weight: 600;
+    transition: 0.3s;
+    width: fit-content;
+    display: inline-block;
+}
+
+
+.send-btn:hover {
+    background: #e0a000;
+}
+
+
+.contact-info {
+    display: grid;
+    gap: 25px;
+}
+
+
+.info-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+
+.info-box {
+    flex: 1;
+}
+
+
+.info-box .icon {
+    width: 50px;
+    height: 50px;
+    background: #ffb400;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+
+.info-box p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+
+/* ======= Hero Image Resize ======= */
+
+.hero-right img {
+    width: 450px !important;  /* ან ცოტა ნაკლები თუ გინდა */
+    height: auto !important;
+    object-fit: cover;
+}
+
+
+
+.education-card,
+.work-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+
+
+/* ======= Background Style Blocks ======= */
+
+.services-section,
+.testimonials-section,
+#pricing,
+.education-section,
+.work-section {
+    background: #f3f3f3;
+    padding: 60px 0;
+}
+
+
+
+/* ✅ Blog Section  */
+
+.blog-section {
+    background: #f3f3f3;
+    padding: 80px 0;
+    margin-top: 120px;
+}
+
+
+.blog-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+
+.blog-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 26px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 580px; 
+}
+
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 32px rgba(0,0,0,0.15);
+}
+
+
+.blog-card img {
+    width: 100%;
+    height: 250px; /* ✅ სურათის პროპორცია ფიგმას მიხედვით */
+    object-fit: cover;
+}
+
+
+.blog-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 18px 20px 10px;
+    color: #000;
+}
+
+
+.blog-card p {
+    font-size: 16px;
+    color: #555;
+    margin: 0 20px 20px;
+    line-height: 1.6;
+    flex-grow: 1; 
+}
+
+
+/* ✅ Read More + ისარი */
+
+.blog-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 20px 25px;
+    font-weight: 600;
+    color: #ffb400;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+
+.blog-link span {
+    font-size: 28px;   
+    line-height: 0;
+    color: #ffb400;
+    font-weight: 700;
+}
+
+
+.blog-link:hover {
+    color: #e0a000;
+    text-decoration: underline;
+}
+
+
+
+/* ========== Footer Section ========== */
+
+
+.site-footer {
+    background: #d2d2d2;      
+    color: #ccc;
+    padding: 40px 0;
+    width: 100%;
+}
+
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+
+.footer-left p {
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+
+
+.footer-left a {
+    color: #0f0f0f;
+    text-decoration: none;
+}
+
+
+.footer-left a:hover {
+    color: #ffb400;
+}
+
+
+.footer-social a {
+    margin-right: 20px;
+    color: #1a1919;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+
+.footer-social a:hover {
+    color: #ffb400;
+}
+
+
+.map-section {
+    margin-top: 100px;
+}
+
+
+
+
+.blog-card .excerpt {
+    font-size: 16px;
+    color: #555;
+    margin: 0 20px 20px;
+    line-height: 1.6;
+}
+
+/* ✅ სრული ტექსტი (ჯერ დამალული) */
+.blog-card .full-text {
+    font-size: 16px;
+    color: #555;
+    margin: 0 20px 20px;
+    line-height: 1.6;
+    display: none;
+}
+
+/* ✅ Read More ღილაკი */
+.blog-card .read-more {
+    background: #ffb400;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    margin: 0 20px 25px;
+    transition: 0.3s;
+    font-size: 16px;
+    color: #000;
+    display: inline-block;
+}
+
+/* ✅ Hover ეფექტი */
+.blog-card .read-more:hover {
+    background: #e0a000;
+}
+
+
+
+
+
+
